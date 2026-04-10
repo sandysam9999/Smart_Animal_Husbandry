@@ -1,0 +1,56 @@
+# =========================
+# Build folders
+# =========================
+/build/
+/dist/
+
+# =========================
+# NetBeans IDE files
+# =========================
+/nbproject/private/
+/nbproject/build-impl.xml
+/nbproject/genfiles.properties
+
+# =========================
+# Compiled files
+# =========================
+*.class
+*.log
+
+# =========================
+# Dependency files (JARs)
+# =========================
+*.jar
+
+# =========================
+# OS generated files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Temporary files
+# =========================
+*.tmp
+*.swp
+
+# =========================
+# Test output
+# =========================
+/test-output/
+
+# =========================
+# Environment & config (if sensitive)
+# =========================
+*.properties
+
+# =========================
+# Node (if you ever add frontend tools)
+# =========================
+node_modules/
+
+# =========================
+# VS Code / other IDEs
+# =========================
+.vscode/
+.idea/

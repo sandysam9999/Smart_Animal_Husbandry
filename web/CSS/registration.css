@@ -1,0 +1,112 @@
+/* Reset + base */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html,body { height: 100%; font-family: "Segoe UI", Roboto, Arial, sans-serif; background: #f4f6f8; color: #1b1b1b; }
+
+/* Page layout */
+.page-wrap { min-height: 100%; display: flex; flex-direction: column; }
+.site-header {
+  display:flex; justify-content:space-between; align-items:center;
+  padding:18px 36px; background:#0f1720; color:#fff;
+  box-shadow: 0 2px 6px rgba(10,10,10,0.08);
+}
+.site-header .logo { font-weight:700; font-size:18px; }
+.site-header .top-nav a { color:#dbeafe; margin-left:14px; text-decoration:none; font-size:14px; }
+.site-header .top-nav a:hover { text-decoration:underline; }
+
+/* Main card */
+.card {
+  width: 980px;
+  max-width: calc(100% - 48px);
+  margin: 28px auto;
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 28px;
+  box-shadow: 0 10px 30px rgba(15,23,42,0.08);
+  border: 1px solid #e6eef7;
+}
+
+/* Headings */
+.card h1 { font-size: 24px; color: #0b1220; margin-bottom:6px; }
+.subtitle { color:#536072; margin-bottom:18px; }
+
+/* Form */
+.form { display:flex; flex-direction:column; gap:14px; }
+.row { display:flex; gap:14px; }
+.row.small-gap { gap:8px; }
+.col { flex:1; display:flex; flex-direction:column; }
+
+label { font-size:13px; color:#253046; margin-bottom:6px; }
+.req { color:#d23; margin-left:6px; font-weight:700; }
+.muted { font-size:12px; color:#7b8896; margin-left:6px; }
+
+input[type="text"],
+input[type="email"],
+input[type="url"],
+input[type="tel"],
+input[type="password"],
+select,
+textarea,
+input[type="file"] {
+  background:#fbfdff;
+  border:1px solid #dbeaf6;
+  padding:10px 12px;
+  border-radius:8px;
+  font-size:14px;
+  color:#0b1220;
+  outline:none;
+}
+
+input[type="file"] { padding:6px; }
+
+textarea { resize:vertical; min-height:60px; }
+
+/* Buttons */
+.form-footer { display:flex; justify-content:space-between; align-items:center; margin-top:6px; flex-wrap:wrap; gap:12px; }
+.buttons { display:flex; gap:10px; align-items:center; }
+
+.btn {
+  display:inline-block; padding:10px 16px; border-radius:8px; text-decoration:none; font-weight:600;
+  border:1px solid transparent; cursor:pointer; font-size:14px;
+}
+.btn.primary { background:#0b84ff; color:#fff; box-shadow: 0 6px 18px rgba(11,132,255,0.18); }
+.btn.primary:hover { transform:translateY(-2px); transition:all .16s ease; }
+.btn.ghost { background:transparent; color:#0b1220; border:1px solid #dbeaf6; }
+
+/* Checkbox */
+.checkbox { display:flex; align-items:center; gap:8px; font-size:13px; color:#5b6b7a; }
+.checkbox input { width:16px; height:16px; }
+
+/* Footer */
+.site-footer { margin-top:auto; padding:18px 36px; text-align:center; color:#6b7280; font-size:13px; }
+
+/* Responsive */
+@media (max-width: 860px) {
+  .row { flex-direction:column; }
+  .site-header { padding:12px 16px; }
+  .card { padding:20px; margin:16px; }
+}
+
+
+/* Years of Experience field - same as other form inputs */
+#experience {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  background: #fff;
+  color: #222;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Focus effect */
+#experience:focus {
+  border-color: #0b84ff;
+  outline: none;
+  box-shadow: 0 0 4px rgba(11,132,255,0.3);
+}
+
+/* Placeholder style */
+#experience::placeholder {
+  color: #999;
+}

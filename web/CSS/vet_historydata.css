@@ -1,0 +1,85 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #101010;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: #1b1b1b;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid #2e2e2e;
+}
+
+header h1 {
+    margin: 0;
+    color: #00bcd4;
+    font-size: 26px;
+}
+
+main {
+    padding: 40px;
+}
+
+.history-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #1b1b1b;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.history-table th,
+.history-table td {
+    padding: 14px;
+    text-align: center;
+    border-bottom: 1px solid #333;
+}
+
+.history-table th {
+    background: #222;
+    color: #00e5ff;
+    font-size: 15px;
+}
+
+.history-table tr:hover {
+    background: #242424;
+}
+
+.view-btn,
+.download-btn {
+    padding: 6px 14px;
+    border-radius: 6px;
+    margin: 3px;
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.view-btn {
+    background: #00bcd4;
+    color: #fff;
+}
+
+.view-btn:hover {
+    background: #0097a7;
+}
+
+.download-btn {
+    background: #4caf50;
+    color: #fff;
+}
+
+.download-btn:hover {
+    background: #449d48;
+}
+
+@media (max-width: 800px) {
+    .history-table th,
+    .history-table td {
+        padding: 10px;
+        font-size: 13px;
+    }
+}

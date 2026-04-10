@@ -1,0 +1,107 @@
+/* GENERAL */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #0f0f0f;
+  color: white;
+}
+
+/* LAYOUT WRAPPER */
+.layout {
+  display: flex;
+  height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 240px;
+  background-color: #233444;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.menu-btn {
+  background: #3b5166;
+  padding: 14px 20px;
+  text-decoration: none;
+  border-radius: 10px;
+  color: white;
+  font-weight: 600;
+  display: block;
+  text-align: center;
+}
+
+.menu-btn:hover {
+  background: #4d6980;
+}
+
+.logout {
+  background: #b71c1c;
+}
+
+.logout:hover {
+  background: #8f1313;
+}
+
+/* CONTENT AREA */
+.content {
+  flex: 1;
+  padding: 30px;
+  overflow-y: auto;
+}
+
+/* BANNER */
+.welcome-banner {
+  text-align: center;
+  background: linear-gradient(135deg, #00bcd4, #00796b);
+  padding: 40px;
+  border-radius: 15px;
+  margin-bottom: 30px;
+}
+
+.welcome-banner h2 {
+  margin: 0;
+  font-size: 28px;
+}
+
+/* STAT CARDS */
+.stats-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #1c1c1c;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0,0,0,0.4);
+}
+
+.card:hover {
+  background: #262626;
+  transform: translateY(-5px);
+  transition: 0.3s;
+}
+
+.card h3 {
+  font-size: 18px;
+  color: #00e5ff;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  margin-top: 40px;
+  color: #aaa;
+}

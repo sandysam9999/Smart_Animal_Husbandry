@@ -1,0 +1,89 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #0f0f0f;
+  color: white;
+}
+
+/* Layout */
+.layout {
+  display: flex;
+  height: 100vh;
+}
+
+/* CONTENT AREA */
+.content {
+  flex: 1;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;        /* ✅ CENTER CONTENT */
+}
+
+/* PAGE TITLE */
+.page-title {
+  color: #00e5ff;
+  margin-bottom: 25px;
+  text-align: center;         /* ✅ CENTER TITLE */
+}
+
+/* SUCCESS MESSAGE */
+.success-msg {
+  color: #4caf50;
+  font-weight: 600;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+/* FORM */
+.complaint-form {
+  width: 100%;
+  max-width: 520px;           /* ✅ CONTROL WIDTH */
+  background: #1c1c1c;
+  padding: 25px 30px;
+  border-radius: 16px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.6);
+}
+
+/* FORM FIELDS */
+.complaint-form label {
+  display: block;
+  margin-top: 15px;
+  font-weight: 600;
+}
+
+.complaint-form input,
+.complaint-form select,
+.complaint-form textarea {
+  width: 100%;
+  margin-top: 6px;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background: #262626;
+  color: white;
+  font-size: 14px;
+}
+
+.complaint-form textarea {
+  height: 110px;
+  resize: none;
+}
+
+/* SUBMIT BUTTON */
+.submit-btn {
+  width: 100%;
+  margin-top: 25px;
+  padding: 14px;
+  background: #00bcd4;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background: #0097a7;
+}

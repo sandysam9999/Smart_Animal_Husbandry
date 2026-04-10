@@ -1,0 +1,118 @@
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  background: #0b1419;
+  color: #e5e5e5;
+}
+
+.dashboard-container {
+  max-width: 1100px;
+  margin: 40px auto;
+  background: #111b22;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.4);
+  padding: 30px;
+}
+
+.dashboard-header {
+  text-align: center;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #1f2d36;
+}
+
+.dashboard-header h1 {
+  font-size: 2em;
+  color: #00bfa5;
+}
+
+.dashboard-header p {
+  color: #9ea7ad;
+}
+
+h2 {
+  color: #00e6b8;
+  margin-top: 25px;
+  border-left: 5px solid #00bfa5;
+  padding-left: 10px;
+}
+
+.appointment-section {
+  margin-top: 25px;
+}
+
+.appointment-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  background: #1a2329;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.appointment-table th, 
+.appointment-table td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #263238;
+}
+
+.appointment-table thead {
+  background: #00bfa5;
+  color: #fff;
+}
+
+.appointment-table tr:hover {
+  background: #263238;
+}
+
+.status {
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 0.85em;
+  font-weight: 600;
+}
+
+.status.upcoming {
+  background: #00bfa5;
+  color: #ffffff;
+}
+
+.status.completed {
+  background: #2e7d32;
+  color: #c8e6c9;
+}
+
+.status.cancelled {
+  background: #c62828;
+  color: #ffebee;
+}
+
+.status.pending {
+  background: #fbc02d;
+  color: #212121;
+}
+
+table td:last-child {
+  color: #b0bec5;
+}
+
+.status {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.status.pending {
+  background: #ff9800;
+  color: white;
+}
+
+.status.approved {
+  background: #4caf50;
+  color: white;
+}
+
+.status.rejected {
+  background: #f44336;
+  color: white;
+}

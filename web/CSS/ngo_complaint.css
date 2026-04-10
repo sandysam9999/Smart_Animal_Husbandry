@@ -1,0 +1,110 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #101010;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: #1b1b1b;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid #2e2e2e;
+}
+
+header h1 {
+    margin: 0;
+    color: #00bcd4;
+    font-size: 26px;
+}
+
+main {
+    padding: 40px;
+}
+
+.complaint-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #1b1b1b;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+.complaint-table th,
+.complaint-table td {
+    padding: 14px;
+    text-align: center;
+    border-bottom: 1px solid #333;
+}
+
+.complaint-table th {
+    background: #222;
+    color: #00e5ff;
+}
+
+.complaint-table tr:hover {
+    background: #242424;
+}
+
+/* Status Badges */
+.status {
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.status.pending {
+    background: #ff9800;
+    color: #000;
+}
+
+.status.approved {
+    background: #4caf50;
+    color: #fff;
+}
+
+.status.rejected {
+    background: #f44336;
+    color: #fff;
+}
+
+.status.resolved {
+    background: #2196f3;
+    color: #fff;
+}
+
+/* Action Buttons */
+.actions form {
+    display: inline-block;
+    margin: 2px;
+}
+
+.approve-btn,
+.reject-btn,
+.resolve-btn {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    color: white;
+}
+
+.approve-btn { background: #4caf50; }
+.reject-btn  { background: #f44336; }
+.resolve-btn { background: #2196f3; }
+
+.approve-btn:hover { background: #449d48; }
+.reject-btn:hover  { background: #d32f2f; }
+.resolve-btn:hover { background: #1976d2; }
+
+@media (max-width: 850px) {
+    .complaint-table th,
+    .complaint-table td {
+        font-size: 14px;
+        padding: 10px;
+    }
+}

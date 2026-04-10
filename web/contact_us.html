@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact Us | Smart Animal Husbandry System</title>
+  <link rel="stylesheet" href="CSS/contact_us.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">🐄 Smart Animal Husbandry System</div>
+    <nav class="top-nav">
+      <a href="home.html">Home</a>
+      <a href="learn_more.html">Learn More</a>
+      <a href="about.html">About Us</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Intro -->
+    <section class="intro">
+      <h1>Contact Us</h1>
+      <p>
+        We’d love to hear from you! Reach out to us with your queries, feedback,
+        or suggestions about the <strong>Smart Animal Husbandry System (SAHS)</strong>.
+      </p>
+    </section>
+
+    <!-- Contact Information -->
+    <section class="contact-info">
+      <div class="card">
+        <h2>📧 Email</h2>
+        <p>support@sahs.org</p>
+      </div>
+      <div class="card">
+        <h2>📞 Phone</h2>
+        <p>+91 98765 43210</p>
+      </div>
+      <div class="card">
+        <h2>📍 Address</h2>
+        <p>Pune, Maharashtra, India</p>
+      </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="contact-form">
+      <h2>Send Us a Message</h2>
+      <form action="submit-contact.php" method="POST" class="form">
+        <div class="row">
+          <div class="col">
+            <label for="name">Full Name<span class="req">*</span></label>
+            <input type="text" id="name" name="name" required placeholder="Your Name">
+          </div>
+          <div class="col">
+            <label for="email">Email<span class="req">*</span></label>
+            <input type="email" id="email" name="email" required placeholder="you@example.com">
+          </div>
+        </div>
+
+        <label for="subject">Subject<span class="req">*</span></label>
+        <input type="text" id="subject" name="subject" required placeholder="Message Subject">
+
+        <label for="message">Message<span class="req">*</span></label>
+        <textarea id="message" name="message" rows="5" required placeholder="Write your message here..."></textarea>
+
+        <div class="form-footer">
+          <button type="submit" class="btn primary">Send Message</button>
+          <button type="reset" class="btn ghost">Clear</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>© 2025 Smart Animal Husbandry System</small>
+  </footer>
+</body>
+</html>

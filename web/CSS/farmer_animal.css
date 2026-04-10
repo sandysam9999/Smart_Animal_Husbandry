@@ -1,0 +1,169 @@
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  background: #0b1419;
+  color: #e5e5e5;
+}
+
+.dashboard-container {
+  max-width: 1100px;
+  margin: 40px auto;
+  background: #111b22;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.4);
+  padding: 30px;
+}
+
+.dashboard-header {
+  text-align: center;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #1f2d36;
+}
+
+.dashboard-header h1 {
+  font-size: 2em;
+  color: #00bfa5;
+}
+
+.dashboard-header p {
+  color: #9ea7ad;
+}
+
+h2 {
+  color: #00e6b8;
+  margin-top: 20px;
+  border-left: 5px solid #00bfa5;
+  padding-left: 10px;
+}
+
+.animal-form-section {
+  margin-top: 30px;
+}
+
+form {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.form-group label {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 5px;
+  color: #b8c2c8;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 8px;
+  background: #1c262b;
+  border: 1px solid #2e3d44;
+  color: #fff;
+  border-radius: 8px;
+}
+
+.form-btn-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn-add, .btn-reset {
+  background: #00bfa5;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-reset {
+  background: #263238;
+}
+
+.btn-add:hover {
+  background: #00e6b8;
+  transform: scale(1.05);
+}
+
+.btn-reset:hover {
+  background: #37474f;
+  transform: scale(1.05);
+}
+
+.animal-table-section {
+  margin-top: 40px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  background: #1a2329;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+thead {
+  background: #00bfa5;
+  color: #fff;
+}
+
+th, td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #263238;
+}
+
+tr:hover {
+  background: #263238;
+}
+
+.status {
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 0.85em;
+  font-weight: 600;
+}
+
+.status.approved {
+  background: #2e7d32;
+  color: #c8e6c9;
+}
+
+.status.pending {
+  background: #fbc02d;
+  color: #212121;
+}
+
+.status.rejected {
+  background: #c62828;
+  color: #ffebee;
+}
+
+button.edit, button.delete {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  color: #b0bec5;
+  transition: 0.3s;
+}
+
+button.edit:hover {
+  color: #00e6b8;
+}
+
+button.delete:hover {
+  color: #ff5252;
+}
