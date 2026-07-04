@@ -25,7 +25,7 @@ public class FarmerRegisterAuthenticator
     return false;
 }
 
-       String query = "INSERT INTO users (name , gender , email , mobile , village , district, fulladdress , password) VALUES(?,?,?,?,?,?,?,?)";
+       String query = "INSERT INTO farmer_user (name , gender , email , mobile , village , district, fulladdress , password) VALUES(?,?,?,?,?,?,?,?)";
        
        try
        {

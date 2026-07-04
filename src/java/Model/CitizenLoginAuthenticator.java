@@ -20,7 +20,7 @@ public class CitizenLoginAuthenticator {
             return 0;
         }
 
-        String query = "SELECT user_id, password FROM users WHERE email=?";
+        String query = "SELECT user_id, password FROM people_users WHERE email=?";
              Connection con = DBconnector.getConnection();
              PreparedStatement pst = con.prepareStatement(query);
         try{

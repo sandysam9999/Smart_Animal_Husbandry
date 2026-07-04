@@ -20,7 +20,7 @@ public class FarmerLoginAuthenticator {
             return 0;
         }
 
-        String query = "SELECT user_id, password FROM users WHERE email=?";
+        String query = "SELECT user_id, password FROM farmer_user WHERE email=?";
              Connection con = DBconnector.getConnection();
              PreparedStatement pst = con.prepareStatement(query);
         try{

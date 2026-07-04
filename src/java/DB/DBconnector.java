@@ -12,7 +12,7 @@ public class DBconnector
         try {
             String URL ="jdbc:mysql://localhost:3306/smart_animal_husbandry";
             String user = "root";
-            String pass = "";
+            String pass = "Sandeep@123";
             Class.forName("com.mysql.cj.jdbc.Driver");
             con = DriverManager.getConnection(URL , user , pass);
             System.out.println("Database connected.");

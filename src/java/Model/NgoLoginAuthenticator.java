@@ -20,7 +20,7 @@ public class NgoLoginAuthenticator {
             return 0;
         }
 
-        String query = "SELECT user_id, password FROM users WHERE email=?";
+        String query = "SELECT user_id, password FROM ngo_users WHERE email=?";
              Connection con = DBconnector.getConnection();
              PreparedStatement pst = con.prepareStatement(query);
         try{

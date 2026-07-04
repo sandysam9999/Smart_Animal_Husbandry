@@ -13,7 +13,7 @@ import javax.servlet.http.HttpServletResponse;
 import java.io.IOException;
 import java.util.List;
 
-@WebServlet("/VetAppointmentServlet")   // 🔥 THIS WAS MISSING
+
 public class VetAppointmentServlet extends HttpServlet {
 
     @Override

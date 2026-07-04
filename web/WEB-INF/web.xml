@@ -13,6 +13,22 @@
         <servlet-name>FarmerVetBookingServlet</servlet-name>
         <servlet-class>controller.FarmerVetBookingServlet</servlet-class>
     </servlet>
+    <servlet>
+        <servlet-name>FarmerAnimalServlet</servlet-name>
+        <servlet-class>controller.FarmerAnimalServlet</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>FarmerAppointmentServlet</servlet-name>
+        <servlet-class>controller.FarmerAppointmentServlet</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>FarmerMedicalServlet</servlet-name>
+        <servlet-class>controller.FarmerMedicalServlet</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>FarmerInventoryServlet</servlet-name>
+        <servlet-class>controller.FarmerInventoryServlet</servlet-class>
+    </servlet>
     <!-- NGO -->
     <servlet>
         <servlet-name>NgoRegisterChecker</servlet-name>
@@ -28,6 +44,10 @@
         <servlet-class>controller.VetLoginChecker</servlet-class>
     </servlet>
     <servlet>
+        <servlet-name>VetRegisterChecker</servlet-name>
+        <servlet-class>controller.VetRegisterChecker</servlet-class>
+    </servlet>
+    <servlet>
         <servlet-name>VetApproveController</servlet-name>
         <servlet-class>controller.VetApproveController</servlet-class>
     </servlet>
@@ -35,6 +55,10 @@
         <servlet-name>VetRejectController</servlet-name>
         <servlet-class>controller.VetRejectController</servlet-class>
     </servlet>
+    <servlet>
+        <servlet-name>VetAppointmentServlet</servlet-name>
+        <servlet-class>controller.VetAppointmentServlet</servlet-class>
+    </servlet>    
     <!-- Citizen -->
     <servlet>
         <servlet-name>CitizenRegisterChecker</servlet-name>
@@ -45,10 +69,10 @@
         <servlet-class>controller.CitizenLoginChecker</servlet-class>
     </servlet>
     <!-- MAPPINGS -->
-    <servlet>
+    <servlet-mapping>
         <servlet-name>FarmerAppointmentServlet</servlet-name>
-        <servlet-class>controller.FarmerAppointmentServlet</servlet-class>
-    </servlet>
+        <url-pattern>/FarmerAppointmentServlet</url-pattern>
+    </servlet-mapping>
     <servlet-mapping>
         <servlet-name>FarmerRegisterChecker</servlet-name>
         <url-pattern>/FarmerRegisterChecker</url-pattern>
@@ -62,6 +86,18 @@
         <url-pattern>/FarmerVetBookingServlet</url-pattern>
     </servlet-mapping>
     <servlet-mapping>
+        <servlet-name>FarmerAnimalServlet</servlet-name>
+        <url-pattern>/FarmerAnimalServlet</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>FarmerMedicalServlet</servlet-name>
+        <url-pattern>/FarmerMedicalServlet</url-pattern>
+    </servlet-mapping>    
+    <servlet-mapping>
+        <servlet-name>FarmerInventoryServlet</servlet-name>
+        <url-pattern>/FarmerInventoryServlet</url-pattern>
+    </servlet-mapping>    
+    <servlet-mapping>
         <servlet-name>NgoRegisterChecker</servlet-name>
         <url-pattern>/NgoRegisterChecker</url-pattern>
     </servlet-mapping>
@@ -74,9 +110,17 @@
         <url-pattern>/VetLoginChecker</url-pattern>
     </servlet-mapping>
     <servlet-mapping>
+        <servlet-name>VetRegisterChecker</servlet-name>
+        <url-pattern>/VetRegisterChecker</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
         <servlet-name>VetApproveController</servlet-name>
         <url-pattern>/VetApproveController</url-pattern>
     </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>VetAppointmentServlet</servlet-name>
+        <url-pattern>/VetAppointmentServlet</url-pattern>
+    </servlet-mapping>    
     <servlet-mapping>
         <servlet-name>VetRejectController</servlet-name>
         <url-pattern>/VetRejectController</url-pattern>
@@ -89,10 +133,7 @@
         <servlet-name>CitizenLoginChecker</servlet-name>
         <url-pattern>/CitizenLoginChecker</url-pattern>
     </servlet-mapping>
-    <servlet-mapping>
-        <servlet-name>FarmerAppointmentServlet</servlet-name>
-        <url-pattern>/FarmerAppointmentServlet</url-pattern>
-    </servlet-mapping>
+
     <session-config>
         <session-timeout>30</session-timeout>
     </session-config>
